@@ -2,56 +2,16 @@
 
 **VitaMarket** es el prototipo de un supermercado online para personas con necesidades alimentarias específicas: productos veganos, vegetarianos, sin gluten, sin lactosa, ecológicos y de nutrición deportiva. Reúne estos productos en un solo lugar y muestra de forma clara sus ingredientes, alérgenos e información nutricional, para que cada persona pueda comprobar si un producto es apto antes de comprarlo.
 
-Prácticas AC2.1 «Diseña y construye tu web» y AC2.2 «Crea una página adaptable con Bootstrap» del ciclo DAW. Desarrollada con HTML y CSS, sin JavaScript.
+Proyecto del módulo de Diseño de interfaces web (DAW), desarrollado con HTML y CSS, sin JavaScript. Reúne dos prácticas:
+
+| Práctica | Qué incluye | Ir al apartado |
+|---|---|---|
+| **AC2.1** · Diseña y construye tu web | Las 6 páginas de la web, con CSS propio, Flexbox y Grid | [AC2.1](#ac21--diseña-y-construye-tu-web) |
+| **AC2.2** · Crea una página adaptable con Bootstrap | La página «Packs semanales», mobile-first, con Bootstrap y Sass | [AC2.2](#ac22--crea-una-página-adaptable-con-bootstrap) |
 
 ## Web publicada
 
 🔗 https://natalipaulino13.github.io/vitaMarket/
-
-## Páginas y recorrido recomendado
-
-| Página | Archivo | Contenido |
-|---|---|---|
-| Inicio | `index.html` | Qué es VitaMarket, atajos por tipo de dieta y productos destacados |
-| Catálogo | `catalogo.html` | Buscador, filtros, 6 productos y paginación |
-| Detalle | `detalle.html` | Ficha de la proteína vegana: ingredientes, alérgenos e información nutricional |
-| Carrito | `carrito.html` | Productos seleccionados, cantidades, subtotales y total |
-| Acceso | `login.html` | Inicio de sesión de demostración |
-| Formulario | `formulario.html` | Datos de entrega del pedido |
-| Packs semanales (AC2.2) | `catalogo-adaptable.html` | Catálogo adaptable de 4 packs por dieta hecho con Bootstrap |
-
-**Recorrido recomendado:**
-
-1. **Inicio** → pulsa «Ver catálogo».
-2. **Catálogo** → en la tarjeta de la proteína vegana, pulsa «Ver detalle».
-3. **Detalle** → consulta la ficha y pulsa «Ver mi carrito».
-4. **Carrito** → pulsa «Continuar con la entrega».
-5. **Acceso** → introduce un correo y una contraseña inventados (mínimo 8 caracteres) y pulsa «Acceder y continuar».
-6. **Formulario** → rellena los datos de entrega con datos ficticios y pulsa «Solicitar entrega».
-
-## AC2.2 · Página adaptable con Bootstrap
-
-**Página nueva:** «Packs semanales» → `catalogo-adaptable.html`
-
-**Cómo abrirla:**
-
-- En la web publicada: https://natalipaulino13.github.io/vitaMarket/catalogo-adaptable.html
-- Desde cualquier página de la web: enlace **«Packs semanales»** del menú principal.
-- En local: doble clic en `catalogo-adaptable.html`.
-
-**Archivos:**
-
-| Archivo | Para qué sirve |
-|---|---|
-| `catalogo-adaptable.html` | La página, creada desde cero |
-| `css/bootstrap.min.css` y `css/bootstrap.min.css.map` | Bootstrap 5.3.9 descargado en local (sin CDN) |
-| `scss/ac22.scss` | CSS propio escrito con Sass (ampliación optativa) |
-| `css/ac22.css` | CSS generado al compilar `ac22.scss`, enlazado después de Bootstrap. No se edita a mano |
-| `.vscode/settings.json` | Configuración de Live Sass Compiler para guardar el CSS compilado en `css/` |
-
-**Diseño mobile-first:** una columna en pantallas estrechas (`row-cols-1`), dos desde 576 px (`row-cols-sm-2`) y cuatro desde 1200 px (`row-cols-xl-4`). Desde 768 px, el nombre y el menú se colocan en la misma línea con una media query `min-width` de `ac22.css`.
-
-**Sass:** variables para colores, radio y espacios; una regla anidada para el menú de la cabecera y el pie; y el mixin `boton-pack($fondo, $texto, $fondo-hover)`, usado en dos variantes de botón (`.btn-pack` verde y `.btn-pack-claro` blanco). Para recompilar: abrir el proyecto en VS Code con la extensión Live Sass Compiler y pulsar «Watch Sass».
 
 ## Abrir el proyecto en local
 
@@ -61,7 +21,33 @@ Prácticas AC2.1 «Diseña y construye tu web» y AC2.2 «Crea una página adapt
 
 No necesita instalación ni servidor: todas las rutas son relativas.
 
-## Funciones representadas pero no implementadas
+---
+
+## AC2.1 · Diseña y construye tu web
+
+### Páginas
+
+| Página | Archivo | Contenido |
+|---|---|---|
+| Inicio | `index.html` | Qué es VitaMarket, atajos por tipo de dieta y productos destacados |
+| Catálogo | `catalogo.html` | Buscador, filtros, 6 productos y paginación |
+| Detalle | `detalle.html` | Ficha de la proteína vegana: ingredientes, alérgenos e información nutricional |
+| Carrito | `carrito.html` | Productos seleccionados, cantidades, subtotales y total |
+| Acceso | `login.html` | Inicio de sesión de demostración |
+| Formulario | `formulario.html` | Datos de entrega del pedido |
+
+Hoja de estilos: `css/estilos.css`.
+
+### Recorrido recomendado
+
+1. **Inicio** → pulsa «Ver catálogo».
+2. **Catálogo** → en la tarjeta de la proteína vegana, pulsa «Ver detalle».
+3. **Detalle** → consulta la ficha y pulsa «Ver mi carrito».
+4. **Carrito** → pulsa «Continuar con la entrega».
+5. **Acceso** → introduce un correo y una contraseña inventados (mínimo 8 caracteres) y pulsa «Acceder y continuar».
+6. **Formulario** → rellena los datos de entrega con datos ficticios y pulsa «Solicitar entrega».
+
+### Funciones representadas pero no implementadas
 
 Es un **prototipo educativo**: no se realizan compras, pagos ni envíos reales. Estas funciones aparecen en la interfaz pero no funcionan, y cada página lo indica con un aviso visible:
 
@@ -75,7 +61,7 @@ Es un **prototipo educativo**: no se realizan compras, pagos ni envíos reales. 
 
 Todos los datos son ficticios.
 
-## Dónde se utilizan Flexbox y Grid
+### Dónde se utilizan Flexbox y Grid
 
 **Flexbox**
 
@@ -99,7 +85,14 @@ Todos los datos son ficticios.
 | Detalle de producto | Áreas con nombre: `"imagen info" / "texto nutricion"` |
 | Catálogo, carrito y formulario | Columna principal + columna lateral (filtros o resumen del pedido) |
 
-## Documentación de diseño y comprobación
+### Cambios posteriores a la entrega
+
+- **Tema oscuro:** con `@media (prefers-color-scheme: dark)` solo cambian los valores de las variables de color.
+- **Pantallas estrechas:** puntos de ruptura a 768 px en el catálogo (filtros encima de los resultados) y en el detalle de producto (una sola columna).
+- **Menú:** nuevo enlace a «Packs semanales» (AC2.2) en las 6 páginas, y enlace «← Volver a los packs semanales» en el catálogo.
+- **Carrito:** corregido el tamaño de la miniatura (`width: 90px`).
+
+### Documentación de la AC2.1
 
 | Documento | Contenido |
 |---|---|
@@ -110,20 +103,68 @@ Todos los datos son ficticios.
 | [Comprobación de accesibilidad](docs/accesibilidad.md) | Tabla de comprobación con evidencias de teclado y foco, contraste y ampliación al 200 % |
 | [Comprobación a 1024 y 1440 px](docs/anchuras.md) | Comportamiento en las dos anchuras de referencia |
 | [Prueba final de usabilidad](docs/prueba-final.md) | Prueba con una compañera y cambios realizados después |
-| [AC2.2 · Boceto estrecho](docs/ac22/boceto-estrecho.svg) | Boceto de «Packs semanales» para un viewport estrecho |
-| [AC2.2 · Nota de comprobación](docs/ac22/comprobacion.md) | Anchos de 320 a 1280 px, teclado y foco, contraste, prueba con una compañera, mejoras y ampliación con Sass |
+
+---
+
+## AC2.2 · Crea una página adaptable con Bootstrap
+
+### Página nueva
+
+**«Packs semanales»** → `catalogo-adaptable.html`: catálogo de 4 packs por dieta (vegano, sin gluten, sin lactosa y deportivo), con imagen, nombre, descripción, precio semanal y un enlace a sus productos en el catálogo. La compra de packs no está implementada y la página lo indica con un aviso.
+
+**Cómo abrirla:**
+
+- En la web publicada: https://natalipaulino13.github.io/vitaMarket/catalogo-adaptable.html
+- Desde cualquier página de la web: enlace **«Packs semanales»** del menú principal.
+- En local: doble clic en `catalogo-adaptable.html`.
+
+### Archivos
+
+| Archivo | Para qué sirve |
+|---|---|
+| `catalogo-adaptable.html` | La página, creada desde cero |
+| `css/bootstrap.min.css` y `css/bootstrap.min.css.map` | Bootstrap 5.3.9 descargado en local (sin CDN) |
+| `scss/ac22.scss` | CSS propio escrito con Sass (ampliación optativa) |
+| `css/ac22.css` | CSS generado al compilar `ac22.scss`, enlazado después de Bootstrap. No se edita a mano |
+| `.vscode/settings.json` | Configuración de Live Sass Compiler para guardar el CSS compilado en `css/` |
+
+### Diseño mobile-first con Bootstrap
+
+- **Rejilla:** una columna en pantallas estrechas (`row-cols-1`), dos desde 576 px (`row-cols-sm-2`) y cuatro desde 1200 px (`row-cols-xl-4`). Las cuatro columnas empiezan en `xl` y no en `lg` porque a 992 px el texto de los botones se partía en tres líneas.
+- **Componentes:** `container`, `card` (con `card-img-top`, `card-body` y `card-footer`), `nav` y botones `btn`.
+- **Utilidades:** espaciado (`py-3`, `py-4`, `mb-2`, `mb-4`, `mt-4`, `pb-3`, `g-4`) y tamaño (`w-100`, `h-100`).
+- **CSS propio:** colores de VitaMarket, aviso, etiqueta del precio, foco visible y una media query `min-width: 768px` que coloca el nombre y el menú en la misma línea.
+
+### Ampliación con Sass
+
+- **Variables:** `$verde`, `$verde-hover`, `$verde-claro`, `$foco`, `$blanco`, `$radio` y `$espacio`.
+- **Regla anidada:** el menú de la cabecera y el pie, con `&:hover`, `&:focus-visible` y `&[aria-current="page"]`.
+- **Mixin con parámetros:** `boton-pack($fondo, $texto, $fondo-hover)`, usado en dos variantes de botón: `.btn-pack` (verde) y `.btn-pack-claro` (blanco).
+- **Recompilar:** abrir el proyecto en VS Code con la extensión Live Sass Compiler y pulsar «Watch Sass».
+
+### Documentación de la AC2.2
+
+| Documento | Contenido |
+|---|---|
+| [Boceto estrecho](docs/ac22/boceto-estrecho.svg) | Boceto de «Packs semanales» para un viewport estrecho |
+| [Nota de comprobación](docs/ac22/comprobacion.md) | Anchos de 320 a 1280 px, teclado y foco, contraste, prueba con una compañera, mejoras y ampliación con Sass |
+| [Capturas](docs/ac22/capturas/) | 13 capturas de los anchos, el foco (antes y después), las mejoras y Sass |
+
+---
 
 ## Procedencia de imágenes y recursos
 
 - **Ilustraciones de productos, imagen de la presentación e iconos** (`img/`): ilustraciones SVG originales creadas con Claude (IA de Anthropic) para este proyecto.
-- **Bocetos** (`docs/bocetos/`): diseñados en SVG con ayuda de Claude.
-- **Capturas de pantalla** (`docs/`): realizadas por mí en Google Chrome sobre la web publicada. Las flechas y explicaciones se añadieron con ayuda de Claude.
+- **Bocetos** (`docs/bocetos/` y `docs/ac22/`): diseñados en SVG con ayuda de Claude.
+- **Capturas de pantalla** (`docs/`): realizadas por mí en el navegador. Las flechas y explicaciones se añadieron con ayuda de Claude.
 - **Bootstrap 5.3.9** (`css/bootstrap.min.css`): descargado de getbootstrap.com, licencia MIT.
-- **Tipografía:** Arial, fuente del sistema. No se usan fuentes ni recursos externos.
+- **Tipografía:** Arial en la AC2.1 y la fuente del sistema que define Bootstrap en la AC2.2. No se usan fuentes externas.
 
 ## Herramientas de IA utilizadas
 
-He utilizado **Claude** (Anthropic) como asistente durante el desarrollo. Así he repartido el trabajo:
+He utilizado **Claude** (Anthropic) como asistente durante el desarrollo de las dos prácticas.
+
+### En la AC2.1
 
 **Lo que he hecho yo:**
 
@@ -143,7 +184,19 @@ He utilizado **Claude** (Anthropic) como asistente durante el desarrollo. Así h
 - Diseñar los bocetos y crear las ilustraciones SVG.
 - Añadir anotaciones a las capturas y calcular los contrastes de color.
 
-**En la AC2.2:**
+### En la AC2.2
 
-- Yo descargué Bootstrap, instalé y configuré el compilador de Sass, creé los archivos, hice todas las pruebas y capturas (anchos, teclado y foco), organicé la prueba con mi compañera y apliqué los cambios.
-- Claude me propuso la idea de los packs, el boceto, el HTML de la página, el CSS de `ac22.css` y su versión en Sass (`ac22.scss`), me explicó cada clase de Bootstrap y cada regla, detectó en mis capturas los fallos del foco y explicó su causa (especificidad y variables de Bootstrap) y añadió las anotaciones a las capturas. Yo lo he revisado, probado y aplicado.
+**Lo que he hecho yo:**
+
+- Descargar Bootstrap, instalar y configurar el compilador de Sass y crear los archivos.
+- Todas las pruebas y capturas: anchos de 320 a 1280 px, teclado y foco.
+- Organizar la prueba con mi compañera y aplicar los cambios.
+
+**En lo que me ha ayudado Claude:**
+
+- Proponer la idea de los packs, el boceto, el HTML de la página, el CSS de `ac22.css` y su versión en Sass (`ac22.scss`).
+- Explicarme cada clase de Bootstrap y cada regla.
+- Detectar en mis capturas los fallos del foco y explicar su causa (especificidad y variables de Bootstrap).
+- Añadir las anotaciones a las capturas.
+
+Yo lo he revisado, probado y aplicado.
