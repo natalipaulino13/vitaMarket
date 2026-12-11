@@ -2,7 +2,7 @@
 
 **VitaMarket** es el prototipo de un supermercado online para personas con necesidades alimentarias específicas: productos veganos, vegetarianos, sin gluten, sin lactosa, ecológicos y de nutrición deportiva. Reúne estos productos en un solo lugar y muestra de forma clara sus ingredientes, alérgenos e información nutricional, para que cada persona pueda comprobar si un producto es apto antes de comprarlo.
 
-Práctica AC2.1 «Diseña y construye tu web» del ciclo DAW. Desarrollada con HTML y CSS, sin JavaScript.
+Prácticas AC2.1 «Diseña y construye tu web» y AC2.2 «Crea una página adaptable con Bootstrap» del ciclo DAW. Desarrollada con HTML y CSS, sin JavaScript.
 
 ## Web publicada
 
@@ -18,6 +18,7 @@ Práctica AC2.1 «Diseña y construye tu web» del ciclo DAW. Desarrollada con H
 | Carrito | `carrito.html` | Productos seleccionados, cantidades, subtotales y total |
 | Acceso | `login.html` | Inicio de sesión de demostración |
 | Formulario | `formulario.html` | Datos de entrega del pedido |
+| Packs semanales (AC2.2) | `catalogo-adaptable.html` | Catálogo adaptable de 4 packs por dieta hecho con Bootstrap |
 
 **Recorrido recomendado:**
 
@@ -27,6 +28,26 @@ Práctica AC2.1 «Diseña y construye tu web» del ciclo DAW. Desarrollada con H
 4. **Carrito** → pulsa «Continuar con la entrega».
 5. **Acceso** → introduce un correo y una contraseña inventados (mínimo 8 caracteres) y pulsa «Acceder y continuar».
 6. **Formulario** → rellena los datos de entrega con datos ficticios y pulsa «Solicitar entrega».
+
+## AC2.2 · Página adaptable con Bootstrap
+
+**Página nueva:** «Packs semanales» → `catalogo-adaptable.html`
+
+**Cómo abrirla:**
+
+- En la web publicada: https://natalipaulino13.github.io/vitaMarket/catalogo-adaptable.html
+- Desde cualquier página de la web: enlace **«Packs semanales»** del menú principal.
+- En local: doble clic en `catalogo-adaptable.html`.
+
+**Archivos:**
+
+| Archivo | Para qué sirve |
+|---|---|
+| `catalogo-adaptable.html` | La página, creada desde cero |
+| `css/bootstrap.min.css` y `css/bootstrap.min.css.map` | Bootstrap 5.3.9 descargado en local (sin CDN) |
+| `css/ac22.css` | CSS propio de la página, enlazado después de Bootstrap |
+
+**Diseño mobile-first:** una columna en pantallas estrechas (`row-cols-1`), dos desde 576 px (`row-cols-sm-2`) y cuatro desde 1200 px (`row-cols-xl-4`). Desde 768 px, el nombre y el menú se colocan en la misma línea con una media query `min-width` de `ac22.css`.
 
 ## Abrir el proyecto en local
 
@@ -85,12 +106,15 @@ Todos los datos son ficticios.
 | [Comprobación de accesibilidad](docs/accesibilidad.md) | Tabla de comprobación con evidencias de teclado y foco, contraste y ampliación al 200 % |
 | [Comprobación a 1024 y 1440 px](docs/anchuras.md) | Comportamiento en las dos anchuras de referencia |
 | [Prueba final de usabilidad](docs/prueba-final.md) | Prueba con una compañera y cambios realizados después |
+| [AC2.2 · Boceto estrecho](docs/ac22/boceto-estrecho.svg) | Boceto de «Packs semanales» para un viewport estrecho |
+| [AC2.2 · Nota de comprobación](docs/ac22/comprobacion.md) | Anchos de 320 a 1280 px, teclado y foco, contraste, prueba con una compañera y mejoras |
 
 ## Procedencia de imágenes y recursos
 
 - **Ilustraciones de productos, imagen de la presentación e iconos** (`img/`): ilustraciones SVG originales creadas con Claude (IA de Anthropic) para este proyecto.
 - **Bocetos** (`docs/bocetos/`): diseñados en SVG con ayuda de Claude.
 - **Capturas de pantalla** (`docs/`): realizadas por mí en Google Chrome sobre la web publicada. Las flechas y explicaciones se añadieron con ayuda de Claude.
+- **Bootstrap 5.3.9** (`css/bootstrap.min.css`): descargado de getbootstrap.com, licencia MIT.
 - **Tipografía:** Arial, fuente del sistema. No se usan fuentes ni recursos externos.
 
 ## Herramientas de IA utilizadas
@@ -114,3 +138,8 @@ He utilizado **Claude** (Anthropic) como asistente durante el desarrollo. Así h
 - Proponer el código HTML y CSS del resto de páginas a partir de los bocetos y de mis decisiones. Yo lo he revisado, probado en el navegador y corregido cuando algo fallaba.
 - Diseñar los bocetos y crear las ilustraciones SVG.
 - Añadir anotaciones a las capturas y calcular los contrastes de color.
+
+**En la AC2.2:**
+
+- Yo elegí la idea de los packs entre las propuestas, descargué Bootstrap, creé los archivos, hice todas las pruebas y capturas (anchos, teclado y foco), detecté que el foco del menú no se veía y organicé la prueba con mi compañera.
+- Claude me propuso el boceto, el HTML de la página y el CSS de `ac22.css`, me explicó cada clase de Bootstrap y cada regla, encontró la causa del problema del foco (especificidad frente a Bootstrap) y añadió las anotaciones a las capturas. Yo lo he revisado, probado y aplicado.
