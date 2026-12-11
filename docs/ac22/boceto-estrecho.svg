@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1260" width="1100" height="1260" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    .box { fill: #ffffff; stroke: #555; stroke-width: 2; }
+    .soft { fill: #f2f2f2; stroke: #555; stroke-width: 2; }
+    .card { fill: #ffffff; stroke: #777; stroke-width: 1.5; }
+    .img { fill: #e6e6e6; stroke: #777; stroke-width: 1.5; }
+    .x { stroke: #999; stroke-width: 1.5; }
+    .btn { fill: #555; }
+    .t { fill: #222; font-size: 14px; }
+    .s { fill: #444; font-size: 12px; }
+    .xs { fill: #666; font-size: 11px; font-style: italic; }
+    .h1 { fill: #111; font-size: 22px; font-weight: bold; }
+    .h2 { fill: #111; font-size: 21px; font-weight: bold; }
+    .h3 { fill: #111; font-size: 16px; font-weight: bold; }
+    .b { font-weight: bold; }
+    .w { fill: #ffffff; font-size: 13px; font-weight: bold; }
+    .note { fill: #7a3e9d; font-size: 13px; }
+    .noteb { fill: #7a3e9d; font-size: 14px; font-weight: bold; }
+    .num { fill: #7a3e9d; }
+    .numt { fill: #ffffff; font-size: 13px; font-weight: bold; }
+    .lead { stroke: #7a3e9d; stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    .mini { fill: #f2f2f2; stroke: #555; stroke-width: 1.5; }
+    .minic { fill: #ffffff; stroke: #777; stroke-width: 1.2; }
+  </style>
+
+  <rect width="1100" height="1260" fill="#ffffff"/>
+  <text x="40" y="34" class="h2">Boceto estrecho · Packs semanales (catalogo-adaptable.html)</text>
+  <text x="40" y="56" class="xs">Viewport estrecho (unos 375 px). Una sola columna: todo apilado de arriba abajo.</text>
+
+  <rect x="40" y="70" width="375" height="1160" class="box"/>
+
+  <rect x="40" y="70" width="375" height="110" class="soft"/>
+  <text x="56" y="100" class="h3">VitaMarket</text>
+  <text x="56" y="132" class="t">Inicio</text>
+  <text x="112" y="132" class="t">Catálogo</text>
+  <text x="185" y="132" class="t b">Packs semanales</text>
+  <line x1="185" y1="137" x2="298" y2="137" stroke="#222" stroke-width="2"/>
+  <text x="56" y="162" class="t">Carrito (2)</text>
+  <text x="140" y="162" class="t">Acceder</text>
+  <circle cx="400" cy="90" r="11" class="num"/><text x="396" y="95" class="numt">1</text>
+
+  <text x="56" y="218" class="h1">Packs semanales por dieta</text>
+  <text x="56" y="244" class="s">Una cesta para cada dieta con los productos</text>
+  <text x="56" y="260" class="s">básicos de la semana.</text>
+  <rect x="56" y="274" width="343" height="42" class="soft" stroke-dasharray="4 3"/>
+  <text x="66" y="300" class="s">La compra de packs no está disponible en el prototipo.</text>
+  <circle cx="400" cy="206" r="11" class="num"/><text x="396" y="211" class="numt">2</text>
+
+  <rect x="56" y="334" width="343" height="360" class="card"/>
+  <rect x="72" y="350" width="311" height="160" class="img"/>
+  <line x1="72" y1="350" x2="383" y2="510" class="x"/>
+  <line x1="383" y1="350" x2="72" y2="510" class="x"/>
+  <text x="170" y="434" class="xs">imagen al 100 % del ancho</text>
+  <text x="72" y="538" class="h3">Pack vegano</text>
+  <text x="72" y="562" class="s">Hamburguesas vegetales, pasta de lentejas</text>
+  <text x="72" y="578" class="s">y bebida de avena.</text>
+  <text x="72" y="612" class="t b">24,90 € / semana</text>
+  <rect x="72" y="632" width="311" height="40" rx="6" class="btn"/>
+  <text x="128" y="657" class="w">Ver productos en el catálogo</text>
+  <circle cx="400" cy="334" r="11" class="num"/><text x="396" y="339" class="numt">3</text>
+
+  <rect x="56" y="712" width="343" height="360" class="card"/>
+  <rect x="72" y="728" width="311" height="160" class="img"/>
+  <line x1="72" y1="728" x2="383" y2="888" class="x"/>
+  <line x1="383" y1="728" x2="72" y2="888" class="x"/>
+  <text x="72" y="916" class="h3">Pack sin gluten</text>
+  <text x="72" y="940" class="s">Pan de molde, pasta y galletas</text>
+  <text x="72" y="956" class="s">certificadas sin gluten.</text>
+  <text x="72" y="990" class="t b">21,50 € / semana</text>
+  <rect x="72" y="1010" width="311" height="40" rx="6" class="btn"/>
+  <text x="128" y="1035" class="w">Ver productos en el catálogo</text>
+
+  <text x="72" y="1098" class="xs">… Pack sin lactosa y Pack deportivo, iguales, uno debajo de otro</text>
+
+  <rect x="40" y="1120" width="375" height="110" class="soft"/>
+  <text x="56" y="1150" class="t">Inicio · Catálogo · Carrito · Acceder</text>
+  <text x="56" y="1180" class="s">© 2026 VitaMarket · Proyecto de clase</text>
+  <circle cx="400" cy="1132" r="11" class="num"/><text x="396" y="1137" class="numt">4</text>
+
+  <circle cx="470" cy="90" r="11" class="num"/><text x="466" y="95" class="numt">1</text>
+  <text x="490" y="88" class="noteb">Cabecera: nombre + navegación</text>
+  <text x="490" y="106" class="note">Los enlaces pasan a la línea siguiente si no caben</text>
+  <text x="490" y="122" class="note">(flex-wrap). «Packs semanales» marcado como página actual.</text>
+
+  <circle cx="470" cy="206" r="11" class="num"/><text x="466" y="211" class="numt">2</text>
+  <text x="490" y="204" class="noteb">Título principal (h1) + texto breve</text>
+  <text x="490" y="222" class="note">Aviso visible: la compra no está implementada,</text>
+  <text x="490" y="238" class="note">así no hay botones falsos.</text>
+
+  <circle cx="470" cy="334" r="11" class="num"/><text x="466" y="339" class="numt">3</text>
+  <text x="490" y="332" class="noteb">Ficha (card) a todo el ancho</text>
+  <text x="490" y="350" class="note">Imagen · nombre (h2) · descripción · precio ·</text>
+  <text x="490" y="366" class="note">enlace con destino real (catalogo.html).</text>
+  <text x="490" y="382" class="note">El enlace ocupa todo el ancho: fácil de pulsar con el dedo.</text>
+
+  <circle cx="470" cy="1132" r="11" class="num"/><text x="466" y="1137" class="numt">4</text>
+  <text x="490" y="1130" class="noteb">Pie sencillo con enlaces y ©</text>
+
+  <text x="470" y="470" class="noteb">Al ensanchar (se añade según el contenido):</text>
+
+  <rect x="470" y="490" width="250" height="170" class="mini"/>
+  <rect x="470" y="490" width="250" height="24" class="minic"/>
+  <rect x="482" y="530" width="108" height="118" class="minic"/>
+  <rect x="600" y="530" width="108" height="118" class="minic"/>
+  <text x="530" y="594" class="s">1</text><text x="650" y="594" class="s">2</text>
+  <text x="740" y="520" class="noteb">2 columnas</text>
+  <text x="740" y="540" class="note">Cuando cada ficha tiene sitio</text>
+  <text x="740" y="556" class="note">para la imagen y el texto sin</text>
+  <text x="740" y="572" class="note">apretarse (row-cols-sm-2).</text>
+  <text x="740" y="596" class="note">Fichas 3 y 4 en la segunda fila.</text>
+
+  <rect x="470" y="690" width="390" height="150" class="mini"/>
+  <rect x="470" y="690" width="390" height="24" class="minic"/>
+  <rect x="482" y="728" width="84" height="100" class="minic"/>
+  <rect x="576" y="728" width="84" height="100" class="minic"/>
+  <rect x="670" y="728" width="84" height="100" class="minic"/>
+  <rect x="764" y="728" width="84" height="100" class="minic"/>
+  <text x="520" y="782" class="s">1</text><text x="614" y="782" class="s">2</text>
+  <text x="708" y="782" class="s">3</text><text x="802" y="782" class="s">4</text>
+  <text x="880" y="720" class="noteb">4 columnas</text>
+  <text x="880" y="740" class="note">Pantallas amplias</text>
+  <text x="880" y="756" class="note">(row-cols-lg-4): los 4</text>
+  <text x="880" y="772" class="note">packs en una fila.</text>
+
+  <text x="470" y="880" class="note">Las columnas se ajustarán al probar: el cambio se</text>
+  <text x="470" y="896" class="note">hace cuando las fichas caben bien, no por un</text>
+  <text x="470" y="912" class="note">modelo de móvil o tablet concreto.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5ODlkN2E4Ni1iMjFiLTRiMmEtODBkNC1lMDdiZDlmZjM3NWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCYUEe9OI5kgWdK0I6xJAegAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYTMyNzgwMS05MmRhLTQxOGItYTQwNy1mOGQxN2U0NjU0NzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoPY3imlzMSfqaU3Vjv/5dvwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggE7bcFsk2jGNM3kLHsmUm+rxAEy90UmUBrzZplq9ngCykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIrk4nkEacl3v+fkwJxypQUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJH6NY4mPvV0vUamwD1mmnRQXFQDcF1PJkqvy2lIE3VxZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR5OZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk4OWQ3YTg2LWIyMWItNGIyYS04MGQ0LWUwN2JkOWZmMzc1Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ4NDczMDM2LWI0NDctNDRhNS05MWUyLWUxMzkwMDQ0MDZlMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCATttwWyTaMY0zeQseyZSb6vEATL3RSZQGvNmmWr2eALKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkkM6lIgzpfEcmx4OLL9Y3lA/jZ+3EKP31i/3nbAla2KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggzcfrCUuu1Q7LKp6gyGvoekZrnF4QX10XtRuC3uoKVjZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLRLq7nDCgqQB6jOuNiQDyOeEdgR1ZbiNXEsQ0uvQYVr5ioXBxRs9fD20YaVgEsFi5Lh2qKjfpXfsyIexdxn92g=</c2pa:manifest></metadata></svg>
