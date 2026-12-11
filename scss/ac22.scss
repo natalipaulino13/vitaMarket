@@ -1,0 +1,100 @@
+$verde: #2f5d34;
+$verde-hover: #24482a;
+$verde-claro: #e8f3e4;
+$foco: #1a4fa3;
+$blanco: #ffffff;
+$radio: 0.5rem;
+$espacio: 0.75rem;
+
+@mixin boton-pack($fondo, $texto, $fondo-hover) {
+  --bs-btn-padding-y: 0.625rem;
+  --bs-btn-color: #{$texto};
+  --bs-btn-bg: #{$fondo};
+  --bs-btn-border-color: #{$verde};
+  --bs-btn-hover-color: #{$blanco};
+  --bs-btn-hover-bg: #{$fondo-hover};
+  --bs-btn-hover-border-color: #{$fondo-hover};
+  --bs-btn-active-color: #{$blanco};
+  --bs-btn-active-bg: #{$fondo-hover};
+  --bs-btn-active-border-color: #{$fondo-hover};
+  border-radius: $radio;
+}
+
+.cabecera-packs,
+.pie-packs {
+  background-color: $verde;
+  color: $blanco;
+
+  .nav-link {
+    color: $blanco;
+    padding-left: 0;
+    margin-right: 1.25rem;
+
+    &:hover {
+      color: $blanco;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 3px solid $blanco;
+      outline-offset: 2px;
+      box-shadow: none;
+    }
+
+    &[aria-current="page"] {
+      font-weight: bold;
+      text-decoration: underline;
+      text-underline-offset: 0.3rem;
+    }
+  }
+}
+
+.marca {
+  color: $blanco;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.aviso-packs {
+  background-color: $verde-claro;
+  border-left: 4px solid $verde;
+  padding: $espacio 1rem;
+}
+
+.precio-pack {
+  display: inline-block;
+  background-color: $verde-claro;
+  color: $verde;
+  font-size: 1.25rem;
+  font-weight: bold;
+  padding: 0.25rem $espacio;
+  border-radius: $radio;
+  margin-bottom: 0;
+}
+
+.btn-pack {
+  @include boton-pack($verde, $blanco, $verde-hover);
+}
+
+.btn-pack-claro {
+  @include boton-pack($blanco, $verde, $verde);
+}
+
+a:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid $foco;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+@media (min-width: 768px) {
+  .cabecera-packs .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cabecera-packs .marca {
+    margin-bottom: 0;
+  }
+}

@@ -45,9 +45,13 @@ Prácticas AC2.1 «Diseña y construye tu web» y AC2.2 «Crea una página adapt
 |---|---|
 | `catalogo-adaptable.html` | La página, creada desde cero |
 | `css/bootstrap.min.css` y `css/bootstrap.min.css.map` | Bootstrap 5.3.9 descargado en local (sin CDN) |
-| `css/ac22.css` | CSS propio de la página, enlazado después de Bootstrap |
+| `scss/ac22.scss` | CSS propio escrito con Sass (ampliación optativa) |
+| `css/ac22.css` | CSS generado al compilar `ac22.scss`, enlazado después de Bootstrap. No se edita a mano |
+| `.vscode/settings.json` | Configuración de Live Sass Compiler para guardar el CSS compilado en `css/` |
 
 **Diseño mobile-first:** una columna en pantallas estrechas (`row-cols-1`), dos desde 576 px (`row-cols-sm-2`) y cuatro desde 1200 px (`row-cols-xl-4`). Desde 768 px, el nombre y el menú se colocan en la misma línea con una media query `min-width` de `ac22.css`.
+
+**Sass:** variables para colores, radio y espacios; una regla anidada para el menú de la cabecera y el pie; y el mixin `boton-pack($fondo, $texto, $fondo-hover)`, usado en dos variantes de botón (`.btn-pack` verde y `.btn-pack-claro` blanco). Para recompilar: abrir el proyecto en VS Code con la extensión Live Sass Compiler y pulsar «Watch Sass».
 
 ## Abrir el proyecto en local
 
@@ -107,7 +111,7 @@ Todos los datos son ficticios.
 | [Comprobación a 1024 y 1440 px](docs/anchuras.md) | Comportamiento en las dos anchuras de referencia |
 | [Prueba final de usabilidad](docs/prueba-final.md) | Prueba con una compañera y cambios realizados después |
 | [AC2.2 · Boceto estrecho](docs/ac22/boceto-estrecho.svg) | Boceto de «Packs semanales» para un viewport estrecho |
-| [AC2.2 · Nota de comprobación](docs/ac22/comprobacion.md) | Anchos de 320 a 1280 px, teclado y foco, contraste, prueba con una compañera y mejoras |
+| [AC2.2 · Nota de comprobación](docs/ac22/comprobacion.md) | Anchos de 320 a 1280 px, teclado y foco, contraste, prueba con una compañera, mejoras y ampliación con Sass |
 
 ## Procedencia de imágenes y recursos
 
@@ -141,5 +145,5 @@ He utilizado **Claude** (Anthropic) como asistente durante el desarrollo. Así h
 
 **En la AC2.2:**
 
-- Yo elegí la idea de los packs entre las propuestas, descargué Bootstrap, creé los archivos, hice todas las pruebas y capturas (anchos, teclado y foco), detecté que el foco del menú no se veía y organicé la prueba con mi compañera.
-- Claude me propuso el boceto, el HTML de la página y el CSS de `ac22.css`, me explicó cada clase de Bootstrap y cada regla, encontró la causa del problema del foco (especificidad frente a Bootstrap) y añadió las anotaciones a las capturas. Yo lo he revisado, probado y aplicado.
+- Yo descargué Bootstrap, instalé y configuré el compilador de Sass, creé los archivos, hice todas las pruebas y capturas (anchos, teclado y foco), organicé la prueba con mi compañera y apliqué los cambios.
+- Claude me propuso la idea de los packs, el boceto, el HTML de la página, el CSS de `ac22.css` y su versión en Sass (`ac22.scss`), me explicó cada clase de Bootstrap y cada regla, detectó en mis capturas los fallos del foco y explicó su causa (especificidad y variables de Bootstrap) y añadió las anotaciones a las capturas. Yo lo he revisado, probado y aplicado.
